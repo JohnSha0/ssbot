@@ -1,5 +1,5 @@
-https://github.com/pyrogram/pyrogram/archive/asyncio.zip
-https://github.com/Tinche/aiofiles/archive/master.zip
-tgcrypto
-motor
-dnspython
+kurigram>=2.1.0
+aiofiles>=23.2.1
+tgcrypto>=1.2.5
+motor>=3.4.0
+dnspython>=2.6.0
